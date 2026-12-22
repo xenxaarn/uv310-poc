@@ -125,8 +125,7 @@ $ sudo python3 tools/scripts/hello-ram-live.py
 sudo python3 tools/scripts/dmss_enter.py
 
 # 2. Upload NPRG9x00p.bin and execute at 0x00100000 (enumerates as 1bbb:f000)
-sudo UV310_LOADER=/path/to/NPRG9x00p.bin python3 tools/scripts/qdload_py.py
-
+sudo UV310_LOADER=./NPRG9x00p.bin python3 tools/scripts/qdload_py.py
 # 3. Run the ARMv5TE proof applet in RAM
 sudo python3 tools/scripts/hello-ram-live.py
 ```
