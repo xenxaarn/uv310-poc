@@ -1,0 +1,5 @@
+normal topology: {0: [1, 129, 130], 1: [2, 131], 2: [3, 132], 3: [4, 133], 4: [5, 134]}
+0x3a reply: 3a
+waiting for 4-interface DMSS ...
+DMSS topology: {0: [1, 129], 1: [2, 130], 2: [3, 131], 3: [4, 132]}
+device: 1478 24576 bcdDevice 0x0

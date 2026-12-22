@@ -1,0 +1,14 @@
+firmware/
+nand/
+*.img
+*.mbn
+*.raw
+logs/loader_ram_0x100000.bin
+toolchain/
+linux/linux-6.6.60/
+Open-Aleka-UV310/build/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.swp

@@ -1,0 +1,17 @@
+loader bytes: 247260 sha256: f3a5ab660c64e2c7f6e1a8c26fe66671726e495f4298b85268b46a0616e2aae0
+payload bytes: 247248 load address: 0x100000 blocks: 244
+06: 7e026ad37e ['02']
+07: 0807014000000000deac7e ['0807014000000000']
+block 1: addr=0x100000 len=1017 reply=7e026ad37e frames=['02'] elapsed=0.0s
+block 2: addr=0x1003f9 len=1017 reply=7e026ad37e frames=['02'] elapsed=0.0s
+block 3: addr=0x1007f2 len=1017 reply=7e026ad37e frames=['02'] elapsed=0.0s
+block 50: addr=0x10c2a9 len=1017 reply=7e026ad37e frames=['02'] elapsed=0.3s
+block 100: addr=0x11894b len=1017 reply=7e026ad37e frames=['02'] elapsed=0.5s
+block 150: addr=0x124fed len=1017 reply=7e026ad37e frames=['02'] elapsed=0.8s
+block 200: addr=0x13168f len=1017 reply=7e026ad37e frames=['02'] elapsed=1.1s
+block 244: addr=0x13c55b len=117 reply=7e026ad37e frames=['02'] elapsed=1.3s
+upload complete in 1.3s
+sending EXEC 05 ...
+exec reply: 7e026ad37e ['02']
+waiting for 1bbb:f000 RAM loader ...
+FOUND 1bbb:f000 topology: {0: [1, 129]}
